@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Карточки и отзывы | Твой Дзен</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<style>
+.kit{width:min(760px,100% - 32px);margin-inline:auto;padding:40px 0 70px}
+.kit h1{font-size:clamp(30px,6vw,46px);margin-bottom:12px}
+.kit h2{margin:44px 0 12px}
+.kit nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-top:12px}
+.box__top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.box h3{font-size:19px}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted);font-size:15px}
+.poster{background:var(--card);border:2px solid var(--acc);border-radius:24px;padding:32px 20px;text-align:center;margin:14px 0}
+.poster .brand{font-family:var(--ff-h);font-size:22px;color:var(--acc)}
+.poster h3{font-size:clamp(32px,8vw,48px);margin:10px 0}
+.poster p{color:var(--muted);max-width:440px;margin:0 auto}
+.qr{width:min(260px,100%);height:auto;margin:20px auto}
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff}
+  .kit{width:100%;padding:0}
+  .kit>*:not(.poster){display:none}
+  .poster{margin:0;padding:22mm 10mm;break-inside:avoid}
+  .qr{width:90mm}
+}
+</style>
+</head>
+<body>
+<main class="kit">
+<span class="eyebrow">Служебная страница</span>
+<h1>Карточки на картах и <em>отзывы</em></h1>
+<p class="lead">Готовые тексты для Яндекс Карт, 2ГИС и Google, плакат для печати и ответы на отзывы. Нажмите «Копировать» и вставьте в нужное поле.</p>
+<nav>
+<a class="btn btn--ghost btn--sm" href="#maps">Карточки</a>
+<a class="btn btn--ghost btn--sm" href="#poster">Плакат</a>
+<a class="btn btn--ghost btn--sm" href="#replies">Ответы</a>
+</nav>
+<div class="note">Перед созданием карточки проверьте правила площадки: картам обычно нужен адрес или зона обслуживания, а Google не принимает бизнес, который работает только онлайн. Адрес и телефон не придумывайте, указывайте настоящие.</div>
+
+<h2 id="maps">Общие поля</h2>
+<div class="box"><div class="box__top"><h3>Название</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="name">Копировать</button></div><div class="txt" id="name">Твой Дзен, Евгений Про</div></div><div class="box"><div class="box__top"><h3>Сайт</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="site">Копировать</button></div><div class="txt" id="site">https://nocontrolonlydzen.ru/</div></div><div class="box"><div class="box__top"><h3>Соцсети и связь</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="soc">Копировать</button></div><div class="txt" id="soc">Telegram: https://t.me/tvoy_dzen
+Блог: https://t.me/protvoydzen
+ВКонтакте: https://vk.ru/tvoydzen</div></div><div class="box"><div class="box__top"><h3>Услуги и цены</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="price">Копировать</button></div><div class="txt" id="price">Ознакомительная встреча, 30 минут: бесплатно
+Стратегическая индивидуальная сессия, 60 минут: 8 000 ₽
+Программа глубокой проработки, 4 встречи по 2 часа: 99 000 ₽
+Программа для поколения Zoomers, 4 встречи, скидка 40%: 59 400 ₽
+Личное сопровождение, 40 часов: 500 000 ₽
+Поддерживающая встреча, 1 час: 15 000 ₽</div></div>
+<h2>Яндекс Карты</h2>
+<div class="box"><div class="box__top"><h3>Описание</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="ya">Копировать</button></div><div class="txt" id="ya">Евгений Про, практик ресурсного состояния. 13 лет практики, ученики из 40 стран.
+
+Работа идёт сразу на трёх уровнях: тело, психика и энергия. Три шага: найти, где уходит сила, проработать это на практике и закрепить.
+
+Формат онлайн, время согласуем после заявки. Начать можно с бесплатной ознакомительной встречи на 30 минут.
+
+Это не медицинская услуга и не психотерапия, врача они не заменяют. Результаты индивидуальны и не гарантируются.</div></div>
+<h2>2ГИС</h2>
+<div class="box"><div class="box__top"><h3>Описание</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="gis">Копировать</button></div><div class="txt" id="gis">Твой Дзен: практика ресурсного состояния с Евгением Про. Для тех, кто устал, живёт в напряжении и хочет вернуть силы и ясность. Работа с телом, психикой и энергией. Индивидуальные встречи и программы онлайн. Ознакомительная встреча 30 минут бесплатно.
+
+Это не медицинская услуга и не психотерапия, врача они не заменяют. Результаты индивидуальны и не гарантируются.</div></div>
+<h2>Google</h2>
+<div class="box"><div class="box__top"><h3>Описание (до 750 знаков)</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="go">Копировать</button></div><div class="txt" id="go">Евгений Про, практик ресурсного состояния, 13 лет практики. Индивидуальная работа онлайн на трёх уровнях: тело, психика, энергия. Ознакомительная встреча 30 минут бесплатно, стратегическая сессия 60 минут 8 000 ₽, программа из 4 встреч 99 000 ₽.
+
+Это не медицинская услуга и не психотерапия, врача они не заменяют. Результаты индивидуальны и не гарантируются.</div></div>
+
+<h2 id="poster">Плакат для печати</h2>
+<div><button type="button" class="btn btn--primary" id="print">Распечатать плакат</button></div>
+<div class="poster">
+<div class="brand">Твой Дзен · Евгений Про</div>
+<h3>Оставьте <em>отзыв</em></h3>
+<p>Наведите камеру телефона на код: откроется форма на сайте.</p>
+<svg class="qr" viewBox="0 0 37 37" role="img" aria-label="QR-код на сайт nocontrolonlydzen.ru" shape-rendering="crispEdges"><rect width="37" height="37" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM23 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM23 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM28 12h1v1h-1zM31 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM5 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM4 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM31 15h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM29 16h1v1h-1zM31 16h1v1h-1zM32 16h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM29 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM7 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM16 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM32 20h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM13 21h1v1h-1zM17 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM18 22h1v1h-1zM21 22h1v1h-1zM22 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM31 22h1v1h-1zM32 22h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM29 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM15 24h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM12 25h1v1h-1zM14 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM16 26h1v1h-1zM17 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM32 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM20 29h1v1h-1zM23 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM21 30h1v1h-1zM23 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM15 31h1v1h-1zM17 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1z" fill="#20262b"/></svg>
+<p>Напишите пару слов в поле «Коротко о запросе» и отправьте. Можно и в Telegram: @tvoy_dzen</p>
+<p><b>nocontrolonlydzen.ru</b></p>
+</div>
+
+<h2 id="replies">10 ответов на отзывы</h2>
+<p class="txt">Не упоминайте в ответах здоровье автора и подробности встреч.</p>
+<div class="box"><div class="box__top"><h3>1. Тёплый отзыв</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r1">Копировать</button></div><div class="txt" id="r1">Спасибо за тёплые слова и за доверие. Рады, что работа вам откликнулась.</div></div><div class="box"><div class="box__top"><h3>2. Короткая оценка без текста</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r2">Копировать</button></div><div class="txt" id="r2">Спасибо за оценку! Если захотите поделиться впечатлениями подробнее, будем рады.</div></div><div class="box"><div class="box__top"><h3>3. Хвалят подход</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r3">Копировать</button></div><div class="txt" id="r3">Благодарим, что отметили подход. Для нас важно, чтобы на встречах было спокойно и понятно.</div></div><div class="box"><div class="box__top"><h3>4. Пишут об изменениях в состоянии</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r4">Копировать</button></div><div class="txt" id="r4">Спасибо, что поделились. У каждого свой путь и темп, и мы ценим ваше участие в этой работе.</div></div><div class="box"><div class="box__top"><h3>5. Про ознакомительную встречу</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r5">Копировать</button></div><div class="txt" id="r5">Спасибо, что нашли время на знакомство. Если появятся вопросы о форматах, напишите нам в Telegram @tvoy_dzen.</div></div><div class="box"><div class="box__top"><h3>6. Нет результата</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r6">Копировать</button></div><div class="txt" id="r6">Спасибо за честный отзыв. Нам жаль, что ожидания не совпали. Напишите, пожалуйста, в Telegram @tvoy_dzen, обсудим вашу ситуацию лично.</div></div><div class="box"><div class="box__top"><h3>7. Дорого</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r7">Копировать</button></div><div class="txt" id="r7">Спасибо за мнение. Цены и состав форматов открыто указаны на сайте, а начать можно с бесплатной ознакомительной встречи на 30 минут.</div></div><div class="box"><div class="box__top"><h3>8. Долго отвечали</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r8">Копировать</button></div><div class="txt" id="r8">Спасибо, что написали об этом. Приносим извинения за ожидание. Напишите нам в Telegram @tvoy_dzen, если вопрос ещё актуален.</div></div><div class="box"><div class="box__top"><h3>9. Сомнения в методе</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r9">Копировать</button></div><div class="txt" id="r9">Понимаем сомнения. Это практика работы с ресурсным состоянием, не медицина и не психотерапия. Задать вопросы можно на бесплатной ознакомительной встрече.</div></div><div class="box"><div class="box__top"><h3>10. Отзыв от незнакомого человека</h3><button type="button" class="btn btn--ghost btn--sm" data-copy="r10">Копировать</button></div><div class="txt" id="r10">Здравствуйте. Не можем сопоставить отзыв с обращением к нам. Напишите, пожалуйста, в Telegram @tvoy_dzen, чтобы мы разобрались.</div></div>
+</main>
+<script>
+document.getElementById("print").onclick=function(){window.print()};
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-copy]");if(!b)return;
+  var el=document.getElementById(b.dataset.copy),t=el.textContent;
+  function done(s){b.textContent=s;setTimeout(function(){b.textContent="Копировать"},1800)}
+  function fallback(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand("copy")}catch(x){}done(ok?"Скопировано":"Выделено, скопируйте")}
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){done("Скопировано")},fallback);else fallback();
+});
+</script>
+</body>
+</html>
