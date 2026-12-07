@@ -218,3 +218,5 @@ section{padding:84px 0}
 .cookie[hidden]{display:none}
 .cookie .btn{flex:none}
 @media (max-width:560px){.cookie{right:16px}}
+.hero__grid>*,.contact__grid>*{min-width:0}
+.hero__card .btn{white-space:normal;text-align:center}
