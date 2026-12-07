@@ -38,6 +38,10 @@
       alert('Заполните имя и контакт для связи');
       return;
     }
+    if (!payload.consent) {
+      alert('Отметьте согласие на обработку персональных данных');
+      return;
+    }
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
     try {

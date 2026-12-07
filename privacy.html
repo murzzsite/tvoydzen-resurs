@@ -1,19 +1,29 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Политика конфиденциальности — Твой Дзен</title>
+<meta name="description" content="Какие данные собирает форма заявки на сайте Твой Дзен и как они используются.">
+<link rel="canonical" href="https://nocontrolonlydzen.ru/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head>
 <body><div class="container doc">
 <p><a href="index.html" style="color:var(--acc)">&larr; На главную</a></p>
 <h1>Политика конфиденциальности</h1>
-<p>Эта страница объясняет, какие данные мы собираем через форму заявки и как их используем.</p>
+<p>Эта страница объясняет, какие данные собираются через форму заявки на сайте nocontrolonlydzen.ru и как они используются. Заявки принимает Евгений Про.</p>
 <h2>Какие данные собираем</h2>
 <ul><li>Имя;</li><li>контакт для связи (Telegram или телефон);</li><li>выбранный формат работы и текст вопроса, если вы его указали.</li></ul>
+<h2>Согласие</h2>
+<p>Отмечая галочку в форме, вы даёте согласие на обработку указанных данных для ответа на заявку. Согласие можно отозвать в любой момент.</p>
 <h2>Зачем</h2>
 <p>Только чтобы связаться с вами по заявке: ответить на вопросы, подобрать формат и согласовать время.</p>
 <h2>Передача третьим лицам</h2>
 <p>Данные не продаются и не передаются третьим лицам, кроме сервисов, необходимых для доставки заявки специалисту.</p>
+<p>Заявка передаётся через сервис Cloudflare в Telegram.</p>
+<h2>Cookie и статистика</h2>
+<p>Рекламные cookie не используются. В браузере сохраняется отметка о закрытии уведомления. Для подсчёта посещений передаются адрес страницы и адрес, с которого вы перешли. Шрифты загружаются с серверов Google.</p>
 <h2>Удаление данных</h2>
 <p>Чтобы удалить ваши данные, напишите в Telegram: <a href="https://t.me/tvoy_dzen" style="color:var(--acc)">@tvoy_dzen</a>.</p>
-</div><script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"tvoydzen-resurs",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</div><div class="cookie" id="cookie" hidden><p>Сайт хранит в браузере только отметку о закрытии этого уведомления и считает посещения. Подробнее в <a href="privacy.html">политике конфиденциальности</a>.</p><button type="button" class="btn btn--primary btn--sm">Понятно</button></div>
+<script>(function(){var c=document.getElementById("cookie");try{if(localStorage.getItem("cookieOk"))return}catch(e){}c.hidden=false;c.querySelector("button").onclick=function(){c.hidden=true;try{localStorage.setItem("cookieOk","1")}catch(e){}}})();</script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"tvoydzen-resurs",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </body></html>

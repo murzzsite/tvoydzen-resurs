@@ -211,3 +211,10 @@ section{padding:84px 0}
   .fact b{font-size:30px}
   .idea__q{font-size:22px}
 }
+.consent{display:flex;gap:10px;align-items:flex-start;margin:4px 0 16px;font-size:13.5px;line-height:1.45;color:var(--muted);cursor:pointer}
+.consent input{width:18px;height:18px;flex:none;margin-top:1px;accent-color:var(--acc)}
+.consent a,.cookie a{color:var(--acc);text-decoration:underline}
+.cookie{position:fixed;left:16px;bottom:16px;z-index:200;max-width:420px;display:flex;gap:14px;align-items:center;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);font-size:13.5px;line-height:1.45}
+.cookie[hidden]{display:none}
+.cookie .btn{flex:none}
+@media (max-width:560px){.cookie{right:16px}}
