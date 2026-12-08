@@ -220,3 +220,11 @@ section{padding:84px 0}
 @media (max-width:560px){.cookie{right:16px}}
 .hero__grid>*,.contact__grid>*{min-width:0}
 .hero__card .btn{white-space:normal;text-align:center}
+
+.gift{padding:0}
+.gift__box{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:36px 40px;border-radius:24px;background:var(--sun-l);border:2px solid var(--sun)}
+.gift__box .eyebrow{color:var(--acc-d);margin-bottom:8px}
+.gift__box h2{margin-bottom:8px}
+.gift__box p{max-width:620px;font-size:17px}
+.gift__box .btn{flex:none}
+@media (max-width:900px){.gift__box{flex-direction:column;align-items:stretch;gap:20px;padding:26px 22px}.gift__box .btn{white-space:normal;text-align:center}}
