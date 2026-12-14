@@ -236,3 +236,7 @@ section{padding:84px 0}
 .gift__box .btn{background:#fff;color:#251b63;font-size:16px;padding:17px 30px}
 .gift__box .btn:hover{background:#e3e0fa}
 .idea h2 em,.idea__q{border-color:#a99cf0}
+.gift--end{padding:64px 0}
+.entry .contact-card{display:flex;flex-direction:column;align-items:flex-start;margin:0;padding:30px}
+.entry .contact-card p{flex:1}
+@media (max-width:560px){.entry .btn{width:100%}.gift--end{padding:44px 0 90px}}

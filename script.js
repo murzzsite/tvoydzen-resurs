@@ -1,6 +1,4 @@
 (() => {
-  const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/MPJ6CZ4B9B';
-
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
@@ -20,47 +18,6 @@
     nav.classList.remove('is-open');
   }));
 
-  const sel = document.getElementById('f-format');
-  document.querySelectorAll('[data-format]').forEach(b => b.addEventListener('click', () => {
-    if (!sel) return;
-    [...sel.options].forEach(o => { if (o.text === b.dataset.format) sel.value = o.value || o.text; });
-  }));
-
-  const form = document.getElementById('leadForm');
-  form?.addEventListener('submit', async e => {
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const orig = btn.textContent;
-    const payload = {};
-    new FormData(form).forEach((v, k) => { payload[k] = v; });
-    if (payload._gotcha) return;
-    if (!payload.name || !payload.contact) {
-      alert('Заполните имя и контакт для связи');
-      return;
-    }
-    if (!payload.consent) {
-      alert('Отметьте согласие на обработку персональных данных');
-      return;
-    }
-    btn.disabled = true;
-    btn.textContent = 'Отправляем...';
-    try {
-      const resp = await fetch(LEAD_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-      });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      btn.textContent = 'Заявка отправлена ✓';
-      form.reset();
-    } catch (err) {
-      console.error(err);
-      btn.textContent = 'Ошибка, попробуйте ещё раз';
-    } finally {
-      setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
-    }
-  });
-
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const href = a.getAttribute('href');
@@ -72,7 +29,7 @@
     });
   });
 
-  const targets = document.querySelectorAll('.adv, .step, .pillar, .tariff, .contact-card, .faq__item, .form, .hero__card, .stats div');
+  const targets = document.querySelectorAll('.adv, .step, .pillar, .tariff, .contact-card, .faq__item, .hero__card, .stats div');
   targets.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver(entries => {
     entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
