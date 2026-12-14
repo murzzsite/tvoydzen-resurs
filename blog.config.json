@@ -1,0 +1,40 @@
+{
+  "siteName": "Твой Дзен",
+  "siteUrl": "https://nocontrolonlydzen.ru",
+  "lang": "ru",
+  "repo": "murzzsite/tvoydzen-resurs",
+  "ref": "MPJ6CZ4B9B",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Об усталости, тревоге и возвращении сил",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Евгений Про",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "С чего начать",
+  "ctaText": "Первая ознакомительная встреча длится 30 минут и проходит бесплатно: обсудим запрос и формат.",
+  "ctaButton": "Записаться",
+  "ctaUrl": "/#contact",
+  "disclaimer": "Статья носит информационный характер и не заменяет консультацию врача, психолога или психотерапевта. Результаты индивидуальны и не гарантируются.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "7717a95a00ff1b9482a3534d2be82327",
+  "previewSecret": "7493d4b25266de34",
+  "theme": {
+    "accent": "var(--acc)",
+    "bg": "var(--bg)",
+    "surface": "var(--card)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--muted)",
+    "accent-soft": "color-mix(in srgb, var(--acc) 9%, #ffffff)",
+    "line": "var(--line)"
+  }
+}

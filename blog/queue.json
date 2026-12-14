@@ -1,0 +1,32 @@
+{
+  "site": "https://nocontrolonlydzen.ru",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "kak-ponyat-chego-hochu-ya",
+      "path": "articles/kak-ponyat-chego-hochu-ya.md",
+      "title": "Жизнь не своя: как отличить свои желания от чужих ожиданий",
+      "description": "Всё делается «надо», желаний мало, жизнь будто не своя. Как отличить свои желания от чужих ожиданий и с какого маленького шага начать.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://nocontrolonlydzen.ru/blog/preview/83f6b4cdfd48/kak-ponyat-chego-hochu-ya/"
+    },
+    {
+      "slug": "trevoga-bez-prichiny-mysli-po-krugu",
+      "path": "articles/trevoga-bez-prichiny-mysli-po-krugu.md",
+      "title": "Тревога без повода: что делать, когда мысли крутятся по кругу",
+      "description": "Мысли крутятся по кругу, расслабиться не получается. Что сделать прямо сейчас, как разобрать тревогу на части и когда обращаться к врачу.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://nocontrolonlydzen.ru/blog/preview/5b45620a27bd/trevoga-bez-prichiny-mysli-po-krugu/"
+    },
+    {
+      "slug": "ustalost-ne-prohodit-posle-otdyha",
+      "path": "articles/ustalost-ne-prohodit-posle-otdyha.md",
+      "title": "Почему усталость не проходит после отдыха и что с этим делать",
+      "description": "Выходные прошли, а сил нет. Разбираем, что ещё забирает энергию кроме нагрузки, как это заметить и когда обязательно идти к врачу.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://nocontrolonlydzen.ru/blog/preview/8b49a476a597/ustalost-ne-prohodit-posle-otdyha/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
