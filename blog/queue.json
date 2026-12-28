@@ -1,15 +1,7 @@
 {
   "site": "https://nocontrolonlydzen.ru",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [
-    {
-      "slug": "trevoga-bez-prichiny-mysli-po-krugu",
-      "path": "articles/trevoga-bez-prichiny-mysli-po-krugu.md",
-      "title": "Тревога без повода: что делать, когда мысли крутятся по кругу",
-      "description": "Мысли крутятся по кругу, расслабиться не получается. Что сделать прямо сейчас, как разобрать тревогу на части и когда обращаться к врачу.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://nocontrolonlydzen.ru/blog/preview/5b45620a27bd/trevoga-bez-prichiny-mysli-po-krugu/"
-    },
     {
       "slug": "ustalost-ne-prohodit-posle-otdyha",
       "path": "articles/ustalost-ne-prohodit-posle-otdyha.md",
@@ -19,7 +11,13 @@
       "preview_url": "https://nocontrolonlydzen.ru/blog/preview/8b49a476a597/ustalost-ne-prohodit-posle-otdyha/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "trevoga-bez-prichiny-mysli-po-krugu",
+      "title": "Тревога без повода: что делать, когда мысли крутятся по кругу",
+      "date": "2026-12-29"
+    }
+  ],
   "published": [
     {
       "slug": "kak-ponyat-chego-hochu-ya",
