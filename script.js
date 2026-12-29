@@ -18,6 +18,22 @@
     nav.classList.remove('is-open');
   }));
 
+  const campaign = new URLSearchParams(location.search);
+  const sourceKey = campaign.get('utm_source');
+  const source = new Map([['vk', 'ВКонтакте'], ['max', 'MAX']]).get(sourceKey);
+  if (source && campaign.get('utm_medium') === 'organic' && campaign.get('utm_campaign') === 'trevoga') {
+    const tags = new URLSearchParams({utm_source: sourceKey, utm_medium: 'organic', utm_campaign: 'trevoga'});
+    document.querySelectorAll('a[href="/#contact"]').forEach(link => {
+      link.href = '/?' + tags.toString() + '#contact';
+    });
+    document.querySelectorAll('#contact a[href^="https://t.me/tvoy_dzen?text="]').forEach(link => {
+      const target = new URL(link.href);
+      const message = target.searchParams.get('text');
+      target.searchParams.set('text', message + '\n\nИсточник: пост в ' + source + '.');
+      link.href = target.href;
+    });
+  }
+
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const href = a.getAttribute('href');
