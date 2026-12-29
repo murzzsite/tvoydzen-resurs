@@ -1,6 +1,6 @@
 {
   "site": "https://nocontrolonlydzen.ru",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "awaiting": [
     {
       "slug": "ustalost-ne-prohodit-posle-otdyha",
@@ -11,14 +11,14 @@
       "preview_url": "https://nocontrolonlydzen.ru/blog/preview/8b49a476a597/ustalost-ne-prohodit-posle-otdyha/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "trevoga-bez-prichiny-mysli-po-krugu",
       "title": "Тревога без повода: что делать, когда мысли крутятся по кругу",
+      "url": "https://nocontrolonlydzen.ru/blog/trevoga-bez-prichiny-mysli-po-krugu/",
       "date": "2026-12-29"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "kak-ponyat-chego-hochu-ya",
       "title": "Жизнь не своя: как отличить свои желания от чужих ожиданий",
