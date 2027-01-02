@@ -1,17 +1,14 @@
 {
   "site": "https://nocontrolonlydzen.ru",
-  "updated": "2027-01-01",
-  "awaiting": [
+  "updated": "2027-01-02",
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "ustalost-ne-prohodit-posle-otdyha",
-      "path": "articles/ustalost-ne-prohodit-posle-otdyha.md",
       "title": "Почему усталость не проходит после отдыха и что с этим делать",
-      "description": "Выходные прошли, а сил нет. Разбираем, что ещё забирает энергию кроме нагрузки, как это заметить и когда обязательно идти к врачу.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://nocontrolonlydzen.ru/blog/preview/8b49a476a597/ustalost-ne-prohodit-posle-otdyha/"
+      "date": "2027-01-05"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "trevoga-bez-prichiny-mysli-po-krugu",
