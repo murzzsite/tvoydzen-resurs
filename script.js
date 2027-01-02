@@ -84,3 +84,44 @@
   }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
   targets.forEach(el => io.observe(el));
 })();
+
+;(() => {
+  const f = document.getElementById('request-visit');
+  if (!f) return;
+  const {name, contact, service, _gotcha} = f.elements;
+  const btn = f.querySelector('button'), note = f.querySelector('[role=status]');
+  f.hidden = false;
+  function validate() {
+    name.setCustomValidity(name.value.trim() ? '' : 'Введите имя.');
+    const c = contact.value.trim();
+    const tel = /^\+?[\d ()-]+$/.test(c) && /^\d{7,15}$/.test(c.replace(/\D/g, ''));
+    contact.setCustomValidity(tel || /^@?[a-zA-Z][a-zA-Z0-9_]{3,31}$/.test(c) ? '' : 'Укажите телефон с кодом или ник Telegram, например @username.');
+  }
+  f.addEventListener('input',validate);
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    validate();
+    if (btn.disabled || !f.reportValidity() || _gotcha.value) return;
+    const body = {name:name.value.trim(), contact:contact.value.trim(), service:service.value, _gotcha:''};
+    const source = new URLSearchParams(location.search).get('utm_source');
+    if (['vk','max','telegram','tg','yandex'].includes(source)) body.source = source;
+    btn.disabled = true;
+    note.textContent = 'Отправляем заявку…';
+    const ctrl = new AbortController();
+    const timer = setTimeout(()=>ctrl.abort(),18000);
+    try {
+      const r = await fetch('https://lead-relay.leestygpt.workers.dev/lead/MPJ6CZ4B9B',{
+        method:'POST', headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ctrl.signal,referrerPolicy:'origin'
+      });
+      const result = await r.json();
+      if (!r.ok || result.ok !== true || result.telegram === false) throw new Error();
+      note.textContent = 'Заявка отправлена Евгению. Время встречи вы согласуете в переписке.';
+      btn.textContent = 'Заявка отправлена';
+      f.reset();
+      for (const field of f.elements) field.disabled=true;
+    } catch {
+      btn.disabled=false;
+      note.textContent='Не удалось подтвердить отправку. Сохраните контакт и напишите Евгению в Telegram по кнопке выше.';
+    } finally {clearTimeout(timer)}
+  });
+})();
