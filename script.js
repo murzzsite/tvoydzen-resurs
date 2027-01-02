@@ -45,6 +45,38 @@
     });
   });
 
+  document.querySelectorAll('[data-booking]').forEach(card => {
+    const link = card.querySelector('a');
+    const url = new URL(link.href);
+    const original = url.searchParams.get('text');
+    const select = card.querySelector('select');
+    const draft = card.querySelector('.book-draft');
+    const copy = card.querySelector('button');
+    const notice = card.querySelector('[role=status]');
+    const refresh = () => {
+      const msg = select.value ? original.replace('Когда вам удобно?', 'Мне удобно ' + select.value + '. Какие есть варианты?') : original;
+      draft.textContent = msg;
+      url.searchParams.set('text', msg);
+      link.href = url.href;
+      notice.textContent = '';
+    };
+    select.addEventListener('change', refresh);
+    refresh();
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(draft.textContent);
+        notice.textContent = 'Скопировано. Вставьте в чат с @tvoy_dzen.';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(draft);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        notice.textContent = 'Текст выделен. Выберите «Копировать».';
+      }
+    });
+  });
   const targets = document.querySelectorAll('.adv, .step, .pillar, .tariff, .contact-card, .faq__item, .hero__card, .stats div');
   targets.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver(entries => {

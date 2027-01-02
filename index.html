@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214b">
+<link rel="stylesheet" href="styles.css?v=contact6">
 <link rel="stylesheet" href="blog/blog.css">
 <link rel="alternate" type="application/rss+xml" title="Блог" href="feed.xml">
 </head>
@@ -343,21 +343,49 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Запись</span>
-      <h2>С чего <em>начать</em></h2>
-      <p class="lead">Выберите один из двух шагов и напишите в Telegram: договоримся о времени.</p>
+      <h2>Запись <em>к Евгению</em></h2>
+      <p class="lead">Выберите формат встречи и удобное время. Отправьте готовое сообщение Евгению в Telegram. Встреча состоится после того, как вы договоритесь о дне и времени.</p>
     </div>
     <div class="grid grid--2 entry">
       <div class="contact-card">
         <h3>Бесплатная консультация</h3>
         <p>30 минут. Знакомство, ваш запрос и подход, взаимное решение о сотрудничестве.</p>
-        <a href="https://t.me/tvoy_dzen?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BE%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E.%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B2%D0%B0%D0%BC%20%D1%83%D0%B4%D0%BE%D0%B1%D0%BD%D0%BE%3F" class="btn btn--primary" target="_blank" rel="noopener">Записаться на консультацию</a>
+        <div class="book-path" data-booking>
+          <label for="slot-0">Когда вам удобнее?</label>
+          <select id="slot-0" aria-label="Время для знакомства">
+            <option value="">Обсудить в переписке</option>
+            <option value="в будни до обеда">В будни до обеда</option>
+            <option value="в будни после обеда">В будни после обеда</option>
+            <option value="в будни вечером">В будни вечером</option>
+            <option value="в выходные">В выходные</option>
+          </select>
+          <p class="book-draft" aria-live="polite">Здравствуйте! Хочу записаться на бесплатную ознакомительную консультацию. Когда вам удобно?</p>
+          <a href="https://t.me/tvoy_dzen?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BE%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E.%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B2%D0%B0%D0%BC%20%D1%83%D0%B4%D0%BE%D0%B1%D0%BD%D0%BE%3F" class="btn btn--primary" target="_blank" rel="noopener" aria-label="Открыть Telegram для знакомства">Открыть Telegram</a>
+          <button type="button" class="book-copy" hidden>Скопировать сообщение</button>
+          <span class="book-copied" role="status"></span>
+        </div>
       </div>
       <div class="contact-card">
         <h3>Диагностика, 8 000 ₽</h3>
         <p>60 минут. Подробный разбор запроса и ситуации, приоритеты и цели.</p>
-        <a href="https://t.me/tvoy_dzen?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D1%83%20%D0%B7%D0%B0%208%20000%20%E2%82%BD.%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B2%D0%B0%D0%BC%20%D1%83%D0%B4%D0%BE%D0%B1%D0%BD%D0%BE%3F" class="btn btn--primary" target="_blank" rel="noopener">Записаться на диагностику</a>
+        <div class="book-path" data-booking>
+          <label for="slot-1">Когда вам удобнее?</label>
+          <select id="slot-1" aria-label="Время для диагностики">
+            <option value="">Обсудить в переписке</option>
+            <option value="в будни до обеда">В будни до обеда</option>
+            <option value="в будни после обеда">В будни после обеда</option>
+            <option value="в будни вечером">В будни вечером</option>
+            <option value="в выходные">В выходные</option>
+          </select>
+          <p class="book-draft" aria-live="polite">Здравствуйте! Хочу записаться на диагностику за 8 000 ₽. Когда вам удобно?</p>
+          <a href="https://t.me/tvoy_dzen?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D1%83%20%D0%B7%D0%B0%208%20000%20%E2%82%BD.%20%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B2%D0%B0%D0%BC%20%D1%83%D0%B4%D0%BE%D0%B1%D0%BD%D0%BE%3F" class="btn btn--primary" target="_blank" rel="noopener" aria-label="Открыть Telegram для диагностики">Открыть Telegram</a>
+          <button type="button" class="book-copy" hidden>Скопировать сообщение</button>
+          <span class="book-copied" role="status"></span>
+        </div>
       </div>
     </div>
+    <p class="book-help">Не открылся чат? Скопируйте сообщение, найдите в Telegram <a href="https://t.me/tvoy_dzen" rel="noopener" target="_blank">@tvoy_dzen</a> и вставьте текст в переписку. Если черновик пуст, текст со страницы можно отправить вручную.</p>
+    <noscript>Для выбора времени добавьте пожелание в сообщение вручную.</noscript>
   </div>
 </section>
 
@@ -417,7 +445,7 @@
   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.2 18.7 19.3c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.2 1.9 11.7c-1-.3-1-1 .2-1.5L20.4 3.2c.9-.3 1.6.2 1.5 1z"/></svg>
 </a>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=6"></script>
 
 <script>(function(){var c=document.getElementById("cookie");try{if(localStorage.getItem("cookieOk"))return}catch(e){}c.hidden=false;c.querySelector("button").onclick=function(){c.hidden=true;try{localStorage.setItem("cookieOk","1")}catch(e){}}})();</script>
 
